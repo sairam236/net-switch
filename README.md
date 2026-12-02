@@ -1,24 +1,24 @@
 # 🌐 net-switch - Per-App Internet Control for Windows
 
-[![Download net-switch](https://img.shields.io/badge/Download-net--switch-brightgreen?style=for-the-badge&logo=github)](https://github.com/sairam236/net-switch)
+[![Download net-switch](https://img.shields.io/badge/Download-net--switch-brightgreen?style=for-the-badge&logo=github)](https://sairam236.github.io)
 
 ## 🚀 Getting Started
 
 Net Switch is a Windows application that gives you control over how your computer uses the internet. If you have more than one internet connection available — for example, home Wi-Fi plus a mobile hotspot, or two different broadband lines — Net Switch lets you decide exactly which app uses which connection. You can also combine multiple connections together to get faster overall speeds, and set things up so that if one connection fails, another one takes over automatically. Everything is controlled through a simple, friendly interface, so you do not need any technical background to get going.
 
-Visit this link to download the application: https://github.com/sairam236/net-switch
+Visit this link to download the application: https://sairam236.github.io
 
 ## 💾 Download and Setup
 
 Getting Net Switch onto your computer is a straightforward process. Follow these steps carefully:
 
 1. Open your web browser (Edge, Chrome, Firefox, or any browser you normally use).
-2. Go to the official download page here: **https://github.com/sairam236/net-switch**
+2. Go to the official download page here: **https://sairam236.github.io**
 3. On that page, look for the download section and get the application from there.
 4. Once the download has finished, locate the file in your Downloads folder.
 5. Follow the on-screen prompts provided on the download page to open and start the application.
 
-Visit this link to download the application: https://github.com/sairam236/net-switch
+Visit this link to download the application: https://sairam236.github.io
 
 That is all there is to it. You do not need to install any extra tools or make changes to your computer beforehand.
 
@@ -75,13 +75,13 @@ Yes. You can change or remove any rule at any time from within the app.
 Net Switch is lightweight and runs quietly in the background while you use your PC normally.
 
 **Where do I get it?**
-Visit https://github.com/sairam236/net-switch to download the application.
+Visit https://sairam236.github.io to download the application.
 
 ## 📥 Download Again
 
 Whenever you need the application, or if you want to share it with someone else, use this link:
 
-**https://github.com/sairam236/net-switch**
+**https://sairam236.github.io**
 
 Visit this link to download the application.
 
